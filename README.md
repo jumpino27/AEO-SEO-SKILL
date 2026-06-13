@@ -91,6 +91,12 @@ git clone https://github.com/jumpino27/AEO-SEO-SKILL.git ~/.claude/skills/aeo
 git clone https://github.com/jumpino27/AEO-SEO-SKILL.git "$env:USERPROFILE\.claude\skills\aeo"
 ```
 
+### …or just ask your AI agent to install it
+
+Don't want to touch the terminal? Paste this to Claude Code (or any LLM coding agent with shell access):
+
+> Install the **aeo** skill globally from https://github.com/jumpino27/AEO-SEO-SKILL — clone the repo into my Claude Code skills directory as `aeo` (`~/.claude/skills/aeo`, or `%USERPROFILE%\.claude\skills\aeo` on Windows), then run its self-test (`node scripts/seo-check.mjs --self-test`) and confirm the `/aeo` skill is available.
+
 Then in Claude Code, run `/aeo` (or just ask it to "audit my site for SEO and AI search"). Requires [Node.js](https://nodejs.org) 18+ for the analyzers. The live Web-Vitals / render-diff step uses the [Claude in Chrome](https://claude.ai/chrome) extension; without it, the skill degrades gracefully to raw-HTML + static analysis and marks unavailable metrics `n/a`.
 
 ## Modes
