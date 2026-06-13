@@ -1,0 +1,25 @@
+# Claude Code session / OMC state (not part of the skill)
+.claude/
+.omc/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Scratch / audit outputs
+*.tmp
+jt_*.html
+jt_*.json
+jt_*.txt
+SEO-AEO-PLAN.md
